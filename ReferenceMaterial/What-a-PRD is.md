@@ -55,8 +55,8 @@ Technical dependencies
 Potential blockers
 
 ## PRDs in Agile vs Waterfall
-Waterfall: PRDs are detailed upfront and rarely change.
-Agile: PRDs are lightweight, evolving documents; user stories and acceptance criteria often live in tools like Jira.
+- Waterfall: PRDs are detailed upfront and rarely change.
+- Agile: PRDs are lightweight, evolving documents; user stories and acceptance criteria often live in tools like Jira.
 
 ## Best Practices
 - Keep it concise but complete
