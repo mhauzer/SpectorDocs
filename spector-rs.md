@@ -182,6 +182,7 @@ Supplemental:
 - **(REQ4.7.2.2)** edit requirements
 - **(REQ4.7.2.3)** remove requirements
 - **(REQ4.7.2.4:S2)** reorder requirements
+  - When a requirement is moved, close the contiguous numeric sequence at its source and shift the contiguous numeric sequence at its destination. Stop at the first numeric gap and preserve each requirement's label prefix.
 
 ## (REQ5) Undo and Redo
 
