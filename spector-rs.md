@@ -133,7 +133,7 @@ Supplemental:
   - **(REQ4.2.2.1.2)** (>REQ2.2) labels should be displayed with bold text.
 - **(REQ4.2.2.2)** (>REQ2.3) description
 
-**(REQ4.2.3)** The requirements should be displayed in the order defined by their labels.
+**(REQ4.2.3)** Requirements should be stored and displayed in label order. Any change to their displayed order should also update the document order and saved file order..
 
 ### (REQ4.3) Creating a New Requirement Specification
 
