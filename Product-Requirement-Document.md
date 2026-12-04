@@ -16,7 +16,7 @@ Requirements often come from and live in different documents with no single sour
 | **Implementers** | Take approved requirements from the repo and build, test and ship against them. | Developers, testers, DevOps, tech writers |
 | **Administrators** | Set up and maintain the tool: workflows, permissions, templates and integrations. | System admins, tool owners, PMO |
 
-## 4. Requirement Specification writing rules
+## 4. Requirement Specification writing guidlines
 - **Clear** — no jargon, no ambiguity, specific examples provided
 - **Complete** — no room for assumptions, all details specified including frequency, accuracy expectations and integration needs
 - **Consistent** — requirements don't contradict each other
