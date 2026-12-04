@@ -178,7 +178,7 @@ Supplemental:
 **(REQ4.7.2)** The User should be able to do the following operations on requirements within the requirement specification document:
 
 - **(REQ4.7.2.1)** add requirements
-  - **(REQ4.7.2.1.1)** new requirements are appended to the end of the requirement list
+  - **(REQ4.7.2.1.1)** If a requirement is selected, the new requirement is inserted immediately after it in the displayed order, using its prefix and next number. Following labels with the same number as the selected requirement retain their prefixes and are increased by one to preserve the insertion order. Subsequent labels retain their prefixes and are increased by one only while their numbers are consecutive with the selected requirement; renumbering stops at the first numbering gap. Labels before the insertion point remain unchanged. If none is selected, the new requirement is appended.
 - **(REQ4.7.2.2)** edit requirements
 - **(REQ4.7.2.3)** remove requirements
 - **(REQ4.7.2.4:S2)** reorder requirements
