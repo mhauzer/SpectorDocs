@@ -5,20 +5,20 @@ A Product Requirements Document (PRD) is a single source of truth that defines a
 ## What a PRD Is
 A PRD describes the product’s essential features, functionality, and behavior. It captures customer needs, business goals, and constraints, serving as a shared reference for cross‑functional teams.
 ### Key characteristics:
-Defines purpose, goals, and user needs
-Lists functional and non‑functional requirements
-Avoids specifying implementation details
-Aligns teams and reduces miscommunication
-Acts as a contract for what success looks like
+- Defines purpose, goals, and user needs
+- Lists functional and non‑functional requirements
+- Avoids specifying implementation details
+- Aligns teams and reduces miscommunication
+- Acts as a contract for what success looks like
 
 ## Why PRDs Matter
 Clear requirements prevent rework, scope creep, and misalignment. Studies show 60–80% of software development cost goes into rework, and effective requirements management can eliminate up to 80% of defects.
 
 Benefits:
-Shared understanding across teams
-Faster decision‑making
-Better prioritization
-Reduced ambiguity and technical risk
+- Shared understanding across teams
+- Faster decision‑making
+- Better prioritization
+- Reduced ambiguity and technical risk
 
 ## Typical Structure of a PRD
 
