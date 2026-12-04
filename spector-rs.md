@@ -30,6 +30,7 @@ Date | Author | Version | Description
 2026-09-16 | Michał Hauzer | v0.2 | Requirement Specification Document Unsaved Changes flag added
 2026-09-17 | Michał Hauzer | v0.3 | Document creation date should be set on new document creation event, not the saving one
 2026-11-13 | Michał Hauzer | v0.3 | Undo
+2026-12-04 | Mateusz Bartczak | v0.3 | Requirement documents merged, this is the only one now
 
 ## Preamble
 
