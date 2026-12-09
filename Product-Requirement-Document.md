@@ -193,3 +193,22 @@ Requirements often come from and live in different documents with no single sour
 **(REQ5.5:S2)** The application should provide a way for the User to redo operations that have been undone.
 
 **(REQ5.6:S2)** The application should provide a way for the User to view the list of operations that can be redone.
+
+## Keyboard shortcuts
+<details>
+<summary>shortcut list</summary>
+
+| Action | Shortcut |
+| ------ | -------- |
+| New Specification | CTRL+N |
+| Open Specification | CTRL+O |
+| Save Specification | CTRL+S |
+| Close Specification | CTRL+W |
+| Exit | CTRL+Q |
+| Add Requirement | CTRL+SHIFT+A |
+| Delete Requirement | CTRL+SHIFT+R |
+| Edit Requirement | CTRL+SHIFT+E |
+| View Requirement | CTRL+SHIFT+V |
+| Accept the Requirement Details dialog | CTRL+ENTER or CTRL+RETURN |.
+
+</details>
