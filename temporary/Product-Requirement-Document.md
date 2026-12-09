@@ -1,6 +1,13 @@
+<details>
+<summary>
+
 ## 1. Summary
 
+</summary>
+
 Spector is a requirement management tool for software delivery teams and stakeholders working with requirement documentation. It acts as the source of truth and makes it easy to store and manage requirement information during their lifecycle including capturing, tracing, analysing and managing changes to information.
+
+</details>
 
 ## 2. Problem Statement
 
@@ -196,21 +203,3 @@ Supplemental:
 
 **(REQ5.6:S2)** The application should provide a way for the User to view the list of operations that can be redone.
 
-## Keyboard shortcuts
-<details>
-<summary>shortcut list</summary>
-
-| Action | Shortcut |
-| ------ | -------- |
-| New Specification | CTRL+N |
-| Open Specification | CTRL+O |
-| Save Specification | CTRL+S |
-| Close Specification | CTRL+W |
-| Exit | CTRL+Q |
-| Add Requirement | CTRL+SHIFT+A |
-| Delete Requirement | CTRL+SHIFT+R |
-| Edit Requirement | CTRL+SHIFT+E |
-| View Requirement | CTRL+SHIFT+V |
-| Accept the Requirement Details dialog | CTRL+ENTER or CTRL+RETURN |.
-
-</details>
