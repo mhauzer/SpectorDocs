@@ -9,9 +9,16 @@ Spector is a requirement management tool for software delivery teams and stakeho
 
 </details>
 
+<details>
+<summary>
+
 ## 2. Problem Statement
 
+</summary>
+
 Requirements often come from and live in different documents with no single source of truth or appropriate tools to manage them as a whole. That makes them hard to trace, analyse, maintain and it makes it hard to manage change. Without a centrally managed repository this leads to increased manual effort, reduced consistency, and difficulty tracking documentation. //Current state hard to trace, no requirements. 
+
+</details>
 
 ## 3. Primary Stakeholder Groups (User Roles)
 
