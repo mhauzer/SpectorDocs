@@ -2,7 +2,6 @@
 <summary>
 
 ## 1. Summary
-
 </summary>
 
 Spector is a requirement management tool for software delivery teams and stakeholders working with requirement documentation. It acts as the source of truth and makes it easy to store and manage requirement information during their lifecycle including capturing, tracing, analysing and managing changes to information.
@@ -11,7 +10,6 @@ Spector is a requirement management tool for software delivery teams and stakeho
 
 <details>
 <summary>
-
 ## 2. Problem Statement
 
 </summary>
