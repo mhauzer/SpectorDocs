@@ -25,6 +25,9 @@ v0.3, 2026-11-13
 
 ## Changelog
 
+<details>
+<summary>view changelog</summary>
+
 Date | Author | Version | Description
 ---- | ------ | ------- | -----------
 2026-09-16 | Michał Hauzer | v0.1 | Initial version
@@ -32,7 +35,8 @@ Date | Author | Version | Description
 2026-09-17 | Michał Hauzer | v0.3 | Document creation date should be set on new document creation event, not the saving one
 2026-11-13 | Michał Hauzer | v0.3 | Undo
 2026-12-04 | Mateusz Bartczak | v0.3 | Requirement documents merged
-
+  
+</details>
 ## Preamble
 
 [GitHub Markdown documentation](https://docs.github.com/en/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
