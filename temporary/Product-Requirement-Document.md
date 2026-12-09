@@ -1,29 +1,12 @@
-<details>
-<summary>
-
 ## 1. Summary
-</summary>
 
 Spector is a requirement management tool for software delivery teams and stakeholders working with requirement documentation. It acts as the source of truth and makes it easy to store and manage requirement information during their lifecycle including capturing, tracing, analysing and managing changes to information.
 
-</details>
-
-<details>
-<summary>
-
 ## 2. Problem Statement
-
-</summary>
 
 Requirements often come from and live in different documents with no single source of truth or appropriate tools to manage them as a whole. That makes them hard to trace, analyse, maintain and it makes it hard to manage change. Without a centrally managed repository this leads to increased manual effort, reduced consistency, and difficulty tracking documentation. //Current state hard to trace, no requirements. 
 
-</details>
-
-<details>
-<summary>
-
 ## 3. Primary Stakeholder Groups (User Roles)
-</summary>
 
 | Group | Role | Example roles |
 | --- | --- | --- |
@@ -32,8 +15,6 @@ Requirements often come from and live in different documents with no single sour
 | **Approvers** | Approve, reject or send back; own scope, priority and change. Also control what goes into a release. | Product owner, sponsor, client as decision-maker, project manager, release manager, steering |
 | **Implementers** | Take approved requirements from the repo and build, test and ship against them. | Developers, testers, DevOps, tech writers |
 | **Administrators** | Set up and maintain the tool: workflows, permissions, templates and integrations. | System admins, tool owners, PMO |
-
-</details>
 
 ## 4. Requirement Specification writing guidlines
 1. Requirements must be labelled.
