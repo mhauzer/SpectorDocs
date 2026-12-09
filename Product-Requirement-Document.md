@@ -17,12 +17,14 @@ Requirements often come from and live in different documents with no single sour
 | **Administrators** | Set up and maintain the tool: workflows, permissions, templates and integrations. | System admins, tool owners, PMO |
 
 ## 4. Requirement Specification writing guidlines
-- **Clear** — no jargon, no ambiguity, specific examples provided
-- **Complete** — no room for assumptions, all details specified including frequency, accuracy expectations and integration needs
-- **Consistent** — requirements don't contradict each other
-- **Testable** — defines specific measurable criteria that can be verified. "Reduce costs by 10%" is testable. "Improve performance" is not.
-- **Traceable** — can be linked throughout the project lifecycle to design, test cases and implementation
-- **Atomic** — each requirement represents a single function only. If you can split it into two requirements, you should.
+1. Requirements must be labelled.
+2. Requirements must be context free.
+3. Requirements must be atomic.
+
+Supplemental:
+
+1. Avoid technical and implementation details as much as possible but no more than that.
+2. In the end, you decide what is a requirement. If you require something, then it is a requirement.
 
 ## 5. Requirements
 ### Label Grammar
