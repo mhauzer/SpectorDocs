@@ -10,6 +10,7 @@ Spector is a requirement management tool for software delivery teams and stakeho
 
 <details>
 <summary>
+
 ## 2. Problem Statement
 
 </summary>
