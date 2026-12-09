@@ -37,6 +37,7 @@ Date | Author | Version | Description
 2026-12-04 | Mateusz Bartczak | v0.3 | Requirement documents merged
   
 </details>
+
 ## Preamble
 
 [GitHub Markdown documentation](https://docs.github.com/en/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
