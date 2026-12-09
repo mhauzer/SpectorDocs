@@ -19,7 +19,11 @@ Requirements often come from and live in different documents with no single sour
 
 </details>
 
+<details>
+<summary>
+
 ## 3. Primary Stakeholder Groups (User Roles)
+</summary>
 
 | Group | Role | Example roles |
 | --- | --- | --- |
@@ -28,6 +32,8 @@ Requirements often come from and live in different documents with no single sour
 | **Approvers** | Approve, reject or send back; own scope, priority and change. Also control what goes into a release. | Product owner, sponsor, client as decision-maker, project manager, release manager, steering |
 | **Implementers** | Take approved requirements from the repo and build, test and ship against them. | Developers, testers, DevOps, tech writers |
 | **Administrators** | Set up and maintain the tool: workflows, permissions, templates and integrations. | System admins, tool owners, PMO |
+
+</details>
 
 ## 4. Requirement Specification writing guidlines
 1. Requirements must be labelled.
