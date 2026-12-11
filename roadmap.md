@@ -34,8 +34,8 @@
 ## v0.3
 
 - [ ] Requirement trees
+  - [ ] Modify requirement labels and make them support nested numbering
   - [ ] Loading and saving requirement trees (to test it we can modify the saved files manually)
-  - [ ] Modifying requirement labels that supports nested numbering
   - [ ] Replace the list view with a tree view
   - [ ] Adding new requirements (two separate actions: add as child, add as a sibling)
   - [ ] Deleting requirements (handling nested requirements appropriately)
