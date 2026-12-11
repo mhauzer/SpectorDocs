@@ -103,6 +103,7 @@
   - Shortcuts customization
   - Requirement details as a part of the view, rather than a dialog form
   - Smart Markdown file editor
+  - Clear Undo list
 - Business Features:
   - Converting Documentation to Specification
   - Converting Code to Specification
