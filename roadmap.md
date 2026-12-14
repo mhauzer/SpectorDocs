@@ -29,7 +29,7 @@
   - [x] Relabelling
 - [x] User Options
 - [x] Drag & drop
-- [ ] Undo
+- [x] Undo
 
 ## v0.3
 
