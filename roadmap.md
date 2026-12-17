@@ -34,8 +34,7 @@
 ## v0.3
 
 - [ ] Requirement trees
-  - [ ] Requirement unique id 
-  - [ ] Modify requirement labels and make them support nested numbering
+  - [x] Requirement unique id 
   - [ ] Loading and saving requirement trees (to test it we can modify the saved files manually)
   - [ ] Replace the list view with a tree view
   - [ ] Adding new requirements (two separate actions: add as child, add as a sibling)
