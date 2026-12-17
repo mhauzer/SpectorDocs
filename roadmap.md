@@ -36,7 +36,7 @@
 - [ ] Requirement trees
   - [x] Requirement unique id 
   - [ ] Loading and saving requirement trees (to test it we can modify the saved files manually)
-  - [ ] Replace the list view with a tree view
+  - [ ] Replace the list view with a tree view ([Displaying relationships in tree view](https://github.com/mhauzer/Spector/issues/116))
   - [ ] Adding new requirements (two separate actions: add as child, add as a sibling)
   - [ ] Deleting requirements (handling nested requirements appropriately)
   - [ ] Moving requirements within the tree (handling nested requirements appropriately)
